@@ -1,0 +1,10 @@
+# Copy to GitHub REPO ROOT as render.yaml (next to MH_DH_Optimizer_2/, not inside it).
+# https://docs.render.com/docs/infrastructure-as-code
+
+services:
+  - type: web
+    name: mh-dh-optimizer
+    runtime: docker
+    rootDir: MH_DH_Optimizer_2
+    plan: free
+    healthCheckPath: /docs
